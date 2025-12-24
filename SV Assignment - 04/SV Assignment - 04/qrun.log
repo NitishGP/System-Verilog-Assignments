@@ -1,0 +1,61 @@
+QuestaSim-64 qrun 2024.3_1 Utility 2024.10 Oct 17 2024
+Start time: 07:41:49 on Mar 12,2025
+qrun -batch -access=rw+/. -timescale 1ns/1ns -mfcu design.sv testbench.sv -voptargs="+acc=npr" -do " run -all; exit" 
+Creating library 'qrun.out/work'.
+QuestaSim-64 vlog 2024.3_1 Compiler 2024.10 Oct 17 2024
+Start time: 07:41:50 on Mar 12,2025
+vlog -timescale 1ns/1ns -mfcu design.sv testbench.sv -work qrun.out/work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr 
+-- Compiling module q9
+
+Top level modules:
+	q9
+End time: 07:41:50 on Mar 12,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+QuestaSim-64 vopt 2024.3_1 Compiler 2024.10 Oct 17 2024
+** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+Start time: 07:41:50 on Mar 12,2025
+vopt -access=rw+/. -timescale 1ns/1ns -mfcu "+acc=npr" -findtoplevels qrun.out/work+1+ -work qrun.out/work -statslog qrun.out/stats_log -csession=incr -o qrun_opt -csessionid=2 
+
+Top level modules:
+	q9
+
+Analyzing design...
+-- Loading module q9
+Optimizing 1 design-unit (inlining 0/1 module instances):
+-- Optimizing module q9(fast)
+Optimized design name is qrun_opt
+End time: 07:41:50 on Mar 12,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 1
+# vsim -batch -lib qrun.out/work -do " run -all; exit" -statslog qrun.out/stats_log qrun_opt -appendlog -l qrun.log 
+# Start time: 07:41:50 on Mar 12,2025
+# //  Questa Sim-64
+# //  Version 2024.3_1 linux_x86_64 Oct 17 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.q9(fast)
+# 
+# run -all
+# '{72, 43, 47, 66, 29, 51, 1, 35, 11, 6, 9, 38, 62, 68, 71, 93, 55, 80, 81, 13, 83, 96, 23, 18, 99, 95, 30, 21, 88, 36, 19, 97, 12, 28, 46, 79, 32, 90, 98, 33, 67, 91, 50, 63, 16, 41, 40, 64, 27, 57, 52, 22, 87, 42, 2, 73, 10, 86, 59, 45, 7, 85, 56, 49, 60, 89, 75, 14, 17, 53, 25, 94, 92, 58, 76, 34, 8, 3, 15, 70, 65, 100, 39, 44, 31, 61, 84, 26, 77, 24, 54, 4, 69, 5, 78, 20, 48, 74, 37}
+# '{43, 47, 66}
+# '{25, 9, 39, 25, 50, 28, 24, 77, 18, 90, 58, 99, 50, 40, 28, 73, 67, 22, 91, 56, 74, 69, 73, 79, 49, 16, 24, 74, 58, 65, 62, 43, 33, 51, 19, 5, 11, 27, 27, 30, 81, 61, 55, 93, 53, 63, 28, 63, 91, 8, 77, 4, 47, 100, 65, 96, 1, 5, 95, 93, 74, 24, 24, 29, 53, 93, 95, 73, 45, 28, 74, 24, 37, 19, 56, 23, 25, 2, 45, 48, 100, 88, 70, 2, 86, 43, 51, 67, 29, 23, 53, 95, 4, 57, 46, 91, 58, 63, 51}
+# exit
+# End time: 07:41:51 on Mar 12,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+End time: 07:41:51 on Mar 12,2025, Elapsed time: 0:00:02
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   0
+    vopt: Errors:   0, Warnings:   1
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   1

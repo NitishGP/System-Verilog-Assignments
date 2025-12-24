@@ -1,0 +1,50 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2024.3_1 2024.10, Oct 17 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/runner
+vq9
+2design.sv|testbench.sv
+DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z2 !s110 1741779710
+!i10b 1
+!s100 =7C?FQ6om]>TdIQLgNJ973
+IAE1PILoYdl>15?fmP2>cE3
+S1
+R1
+w1741779706
+8q9_10.sv
+Fq9_10.sv
+!i122 0
+L0 1 26
+VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2024.3_1;79
+r1
+!s85 0
+31
+!s108 1741779710.000000
+!s107 q9_10.sv|testbench.sv|design.sv|
+!s90 -timescale|1ns/1ns|-mfcu|design.sv|testbench.sv|-work|qrun.out/work|-statslog|qrun.out/stats_log|-writesessionid|+qrun.out/top_dus|-csession=incr|
+!i113 0
+o-timescale 1ns/1ns -mfcu -work qrun.out/work
+Z3 tCvgOpt 0
+Tqrun_opt
+R2
+VM6?l`h]4=P@:PY8`f=A^B0
+04 2 4 work q9 fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-access=rw+/. -timescale 1ns/1ns -mfcu +acc=npr -work qrun.out/work
+R3
+nqrun_opt
+OL;O;2024.3_1;79
